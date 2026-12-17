@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ajustes de XOBOOK"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnPickFolder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Seleccionar carpeta de libros (PDF)" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Tipografía:"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnFontArial" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Arial" />
+            <Button android:id="@+id/btnFontTimes" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Times" />
+            <Button android:id="@+id/btnFontFast" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Fast Sans" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvFontPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="8dp"
+            android:text="Vista previa de tipografía seleccionada" />
+
+        <CheckBox
+            android:id="@+id/cbBlackAndWhite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modo Blanco y Negro (Kindle)" />
+
+        <CheckBox
+            android:id="@+id/cbGrain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Textura de grano / ruido E-Ink" />
+
+        <CheckBox
+            android:id="@+id/cbAntiMotion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modo Antimareo (círculos laterales)" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Intensidad filtro daltonismo (1% - 100%)" />
+
+        <SeekBar
+            android:id="@+id/sbColorBlindIntensity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Cerrar sesión" />
+    </LinearLayout>
+</ScrollView>
